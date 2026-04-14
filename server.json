@@ -1,0 +1,16 @@
+{
+  "name": "io.rynko/flow",
+  "description": "Validation gateway for AI agent outputs. Schema and business rule checks, human approvals, cryptographic attestation via Run IDs. Gates auto-surface as MCP tools.",
+  "repository": {
+    "url": "https://github.com/rynko-dev/flow-mcp",
+    "source": "github"
+  },
+  "homepage": "https://rynko.dev",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://api.rynko.dev/api/flow/mcp"
+    }
+  ]
+}

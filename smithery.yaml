@@ -1,0 +1,6 @@
+name: "Rynko Flow"
+description: "Validation gateway for AI agent outputs. Schema + business rule checks, human approvals, cryptographic attestation via Run IDs."
+icon: "icon.png"
+startCommand:
+  type: "http"
+  remoteUrl: "https://api.rynko.dev/api/flow/mcp"
